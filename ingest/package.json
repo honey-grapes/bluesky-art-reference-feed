@@ -20,6 +20,7 @@
   },
   "dependencies": {
     "@atproto/lex": "^0.8.3",
-    "@bsky/jetstream": "^2.0.0"
+    "@bsky/jetstream": "^2.0.0",
+    "redis": "^6.4.0"
   }
 }
