@@ -4,6 +4,7 @@
   "description": "",
   "scripts": {
     "dev": "tsx watch src/index.ts",
+    "count": "tsx src/counter.ts",
     "typecheck": "tsc --noEmit"
   },
   "engines": {
