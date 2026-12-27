@@ -1,3 +1,4 @@
 # Environment variables
 .env
 ingest/node_modules/
+.DS_Store

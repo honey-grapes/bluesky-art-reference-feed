@@ -87,7 +87,6 @@
         "type": "string"
       },
       "maxItems": 3,
-      "uniqueItems": true,
       "description": "Language setting of client side"
     }
   },
