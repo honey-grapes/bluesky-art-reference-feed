@@ -2,16 +2,12 @@ import { getImages } from "./embeds.js";
 import type { QueueMessageV1 } from "./generated/queue-message.js";
 export type QueueMessage = QueueMessageV1;
 
-interface CreateEvent {
+export interface CreateEvent {
   did: string;
   time: string;
   commit: {
     rkey: string;
-    record: {
-      createdAt?: string;
-      embed?: unknown;
-      langs?: unknown[];
-    };
+    record: Record<string, unknown>;
   };
 }
 

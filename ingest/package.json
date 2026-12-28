@@ -24,6 +24,8 @@
   "dependencies": {
     "@atproto/lex": "^0.8.3",
     "@bsky/jetstream": "^2.0.0",
+    "ajv": "^8.21.0",
+    "ajv-formats": "^3.0.1",
     "redis": "^6.4.0"
   }
 }
