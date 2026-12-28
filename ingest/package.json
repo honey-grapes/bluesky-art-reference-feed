@@ -6,7 +6,8 @@
     "dev": "tsx watch src/index.ts",
     "count": "tsx src/counter.ts",
     "typecheck": "tsc --noEmit",
-    "gen:types": "json2ts --ignoreMinAndMaxItems -i ../contracts/queue-message.v1.schema.json -o src/generated/queue-message.ts"
+    "gen:types": "json2ts --ignoreMinAndMaxItems -i ../contracts/queue-message.v1.schema.json -o src/generated/queue-message.ts",
+    "start": "tsx src/index.ts"
   },
   "engines": {
     "node": ">=26"
