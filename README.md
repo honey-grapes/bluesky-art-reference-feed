@@ -4,7 +4,7 @@ A real-time computer-vision pipeline over Bluesky's public firehose that finds g
 
 > **Status: in progress.** The ingester works end to end: it reads Bluesky's Jetstream, filters image posts, validates each job against a shared schema, and queues it in Redis Streams. Vision workers, the feed server and the agent are next. See [Roadmap](#roadmap).
 
-## Why
+## Usage
 
 Collecting drawing references by hand is slow. Bluesky has a public, real-time stream of every post, so references can be found automatically: the pipeline detects features new images and ranks them by quality.
 
